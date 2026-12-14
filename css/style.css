@@ -9,8 +9,8 @@
 @media(max-width:540px){.feature-grid,.place-grid{grid-template-columns:1fr}.filters{flex-direction:column}.filters select{min-width:0}footer{flex-direction:column}.site-header{padding-top:18px;padding-bottom:18px}.hero{padding-top:45px}.centered-hero img{height:240px}}
 
 /* Rio design: new homepage banner; inner-page structure retained. */
-:root{--ink:#173b40;--paper:#f8f7f2;--accent:#087f77;--muted:#5d7374;--line:#dbe4e0}
-.rio{background:var(--paper)}.rio .site-header{max-width:none;padding:19px 5vw;background:#fff;border-bottom:1px solid var(--line)}.rio .brand{color:#0a615f;font-size:1.5rem}.rio .brand span{font-size:.62rem}.rio nav a:hover{color:#087f77}.home-main{max-width:none;padding:0}.rio-banner{height:min(78vh,760px);min-height:540px;position:relative;overflow:hidden;background:#174f61;color:#fff}.rio-banner>video{width:100%;height:100%;object-fit:cover;object-position:center 52%;position:absolute;inset:0}.banner-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,35,48,.82) 0%,rgba(5,35,48,.45) 48%,rgba(5,35,48,.08) 100%)}.banner-copy{position:absolute;left:8%;top:50%;transform:translateY(-50%);max-width:720px}.banner-copy .eyebrow{color:#f9d991}.banner-copy h1{font-size:clamp(4.2rem,9vw,9rem);line-height:.95;margin:20px 0 24px;letter-spacing:-.055em}.banner-copy h1 em{font-weight:500;color:#ffe0a0}.banner-copy>p:not(.eyebrow){max-width:560px;font-size:1.15rem;line-height:1.7;color:#f4f5ee}.banner-actions{display:flex;align-items:center;gap:27px;flex-wrap:wrap;margin-top:22px}.banner-actions .button{background:#f4d28a;color:#163e42;border-radius:50px}.banner-link{font-weight:700;color:white}.banner-link:hover{color:#f4d28a}.banner-location{position:absolute;right:5%;bottom:30px;font-size:.75rem;letter-spacing:.2em}.home-intro{text-align:center;max-width:850px}.home-intro h2{margin:12px 0;font-size:clamp(2.5rem,5vw,4rem)}.home-intro>p:last-child{font-size:1.12rem;line-height:1.8;color:var(--muted)}.home-features{max-width:1240px;margin:auto}.section-link{font-weight:700;color:var(--accent)}.home-cta{background:#dcefeb;padding:65px max(5vw,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:30px}.home-cta h2{margin:10px 0}.home-cta p{max-width:550px}.home-cta .button{white-space:nowrap;border-radius:40px}.rio .place-card{border-radius:9px;box-shadow:0 10px 30px #123b3b0b}.rio .place-card img{aspect-ratio:1.5}.details-btn{display:block;background:none;border:0;color:var(--accent);font:inherit;font-weight:700;cursor:pointer;padding:4px 0 15px;text-align:left}.visitor-details{background:#edf5f1;border-left:3px solid var(--accent);padding:12px;margin:0 0 15px;line-height:1.6;font-size:.88rem}.save-btn{border-radius:30px}.heading-count{font-family:'DM Sans',sans-serif;font-size:1.5rem;vertical-align:middle}.field-error{font-weight:500;color:#b12c35;min-height:0}.contact-form [aria-invalid=true]{border:2px solid #b12c35}.form-error{color:#b12c35}.form-success{color:#087f72}.rio .about-layout img{border-radius:12px;aspect-ratio:1.3;object-fit:cover}
+:root{--ink:#173b40;--paper:#f8f7f2;--accent:#07645e;--muted:#5d7374;--line:#dbe4e0}
+.rio{background:var(--paper)}.rio .site-header{max-width:none;padding:19px 5vw;background:#fff;border-bottom:1px solid var(--line)}.rio .brand{color:#0a615f;font-size:1.5rem}.rio .brand span{font-size:.62rem}.rio nav a:hover{color:var(--accent)}.home-main{max-width:none;padding:0}.rio-banner{height:min(78vh,760px);min-height:540px;position:relative;overflow:hidden;background:#174f61;color:#fff}.rio-banner>video{width:100%;height:100%;object-fit:cover;object-position:center 52%;position:absolute;inset:0}.banner-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,35,48,.94) 0%,rgba(5,35,48,.84) 55%,rgba(5,35,48,.72) 100%)}.banner-copy{position:absolute;left:8%;top:50%;transform:translateY(-50%);max-width:720px}.banner-copy .eyebrow{color:#f9d991}.banner-copy h1{font-size:clamp(4.2rem,9vw,9rem);line-height:.95;margin:20px 0 24px;letter-spacing:-.055em}.banner-copy h1 em{font-weight:500;color:#ffe0a0}.banner-copy>p:not(.eyebrow){max-width:560px;font-size:1.15rem;line-height:1.7;color:#f4f5ee}.banner-actions{display:flex;align-items:center;gap:27px;flex-wrap:wrap;margin-top:22px}.banner-actions .button{background:#f4d28a;color:#163e42;border-radius:50px}.banner-link{font-weight:700;color:white}.banner-link:hover{color:#f4d28a}.banner-location{position:absolute;right:5%;bottom:30px;font-size:.75rem;letter-spacing:.2em;background:rgba(5,35,48,.9);padding:8px 12px;border-radius:4px}.home-intro{text-align:center;max-width:850px}.home-intro h2{margin:12px 0;font-size:clamp(2.5rem,5vw,4rem)}.home-intro>p:last-child{font-size:1.12rem;line-height:1.8;color:var(--muted)}.home-features{max-width:1240px;margin:auto}.section-link{font-weight:700;color:var(--accent)}.home-cta{background:#dcefeb;padding:65px max(5vw,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:30px}.home-cta h2{margin:10px 0}.home-cta p{max-width:550px}.home-cta .button{white-space:nowrap;border-radius:40px}.rio .place-card{border-radius:9px;box-shadow:0 10px 30px #123b3b0b}.rio .place-card img{aspect-ratio:1.5}.details-btn{display:block;background:none;border:0;color:var(--accent);font:inherit;font-weight:700;cursor:pointer;padding:4px 0 15px;text-align:left}.visitor-details{background:#edf5f1;border-left:3px solid var(--accent);padding:12px;margin:0 0 15px;line-height:1.6;font-size:.88rem}.save-btn{border-radius:30px}.heading-count{font-family:'DM Sans',sans-serif;font-size:1.5rem;vertical-align:middle}.field-error{font-weight:500;color:#b12c35;min-height:0}.contact-form [aria-invalid=true]{border:2px solid #b12c35}.form-error{color:#b12c35}.form-success{color:var(--accent)}.rio .about-layout img{border-radius:12px;aspect-ratio:1.3;object-fit:cover}
 @media(max-width:800px){.rio-banner{min-height:600px}.banner-copy{left:6%;right:6%}.banner-copy h1{font-size:clamp(3.7rem,11vw,6rem)}.home-cta{flex-direction:column;align-items:flex-start}}
 @media(max-width:540px){.rio-banner{min-height:570px;height:75vh}.banner-copy h1{font-size:3.7rem}.banner-copy>p:not(.eyebrow){font-size:1rem}.banner-location{font-size:.55rem}.home-intro,.home-features{padding-left:6vw;padding-right:6vw}}
 .rio-video {
@@ -36,6 +36,32 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 10;
+    top: 12px;
+    left: 12px;
+    padding: 12px 16px;
+    transform: translateY(calc(-100% - 16px));
+    background: #fff;
+    color: #173b40;
+    border: 2px solid #173b40;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+:focus-visible {
+    outline: 3px solid #173b40;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px #fff;
+}
+
+.menu-toggle {
+    cursor: pointer;
 }
 
 @media (max-width: 600px) {

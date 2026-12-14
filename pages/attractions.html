@@ -8,10 +8,11 @@
         <link rel="stylesheet" href="../css/style.css">
     </head>
     <body class="rio">
+        <a class="skip-link" href="#main-content">Skip to main content</a>
         <header class="site-header">
             <a class="brand" href="index.html">RIO<span> / CITY GUIDE</span>
             </a>
-            <nav aria-label="Main navigation">
+            <nav id="primary-navigation" aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="attractions.html">Attractions</a>
                 <a href="favourites.html">My Places <span class="fav-count">0</span>
@@ -19,9 +20,9 @@
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
             </nav>
-            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <button class="menu-toggle" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
         </header>
-        <main class="section listing-page">
+        <main id="main-content" class="section listing-page">
             <p class="eyebrow">THE RIO CITY GUIDE</p>
             <h1>Places to discover</h1>
             <p class="lead">Find your next adventure. Search by name or keyword, filter by category, and save places you love.</p>

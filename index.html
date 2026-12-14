@@ -7,10 +7,11 @@
         <title>Welcome | Rio City Guide</title>
         <link rel="stylesheet" href="css/style.css"></head>
         <body class="rio">
+            <a class="skip-link" href="#main-content">Skip to main content</a>
             <header class="site-header">
                 <a class="brand" href="index.html">RIO<span> / CITY GUIDE</span>
                 </a>
-                <nav aria-label="Main navigation">
+                <nav id="primary-navigation" aria-label="Main navigation">
                     <a href="index.html">Home</a>
                     <a href="pages/attractions.html">Attractions</a>
                     <a href="pages/favourites.html">My Places <span class="fav-count">0</span>
@@ -18,12 +19,13 @@
                     <a href="pages/about.html">About</a>
                     <a href="pages/contact.html">Contact</a>
                 </nav>
-                <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+                <button class="menu-toggle" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">☰</button>
             </header>
-            <main class="home-main">
+            <main id="main-content" class="home-main">
                 <section class="rio-banner" aria-label="Rio de Janeiro panorama">
                     <video class="banner-video" autoplay muted loop playsinline preload="metadata" poster="images/brazil.jpg" aria-label="Video panorama of Rio de Janeiro">
                         <source src="images/RioDeJaneiroWebsite.mp4" type="video/mp4">
+                        <track kind="captions" src="captions/rio-video.en.vtt" srclang="en" label="English captions" default>
                         Your browser does not support HTML video.
                     </video>
                     <div class="banner-shade"></div>
