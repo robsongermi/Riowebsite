@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Discover Rio de Janeiro attractions, beaches, culture and favourite places.">
+        <title>Contact | Rio City Guide</title>
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+    <body class="rio">
+        <header class="site-header">
+            <a class="brand" href="index.html">RIO<span> / CITY GUIDE</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="attractions.html">Attractions</a>
+                <a href="favourites.html">My Places <span class="fav-count">0</span>
+                </a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        </header>
+        <main class="section contact-page">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Have a Rio question?</h1>
+            <p class="lead">Share a travel question, suggestion or a favourite hidden gem.</p>
+            <form id="contactForm" class="contact-form" novalidate>
+                <label>Your name<input name="name" autocomplete="name" required minlength="2" maxlength="80" placeholder="Your name">
+                    <small class="field-error" data-error="name">
+
+                    </small>
+                </label>
+                <label>Telephone number<input name="phone" type="tel" autocomplete="tel" required minlength="10" maxlength="20" placeholder="Your phone number">
+                    <small class="field-error" data-error="phone">
+
+                    </small>
+                    </label>
+
+
+
+                <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+                    <small class="field-error" data-error="email">
+
+                    </small>
+                </label>
+                <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="2000" placeholder="Tell us about it…">
+
+                </textarea>
+                <small class="field-error" data-error="message">
+
+                </small>
+            </label>
+            <button class="button" type="submit">Send enquiry</button>
+            <p id="formFeedback" role="status" aria-live="polite">
+
+            </p>
+        </form>
+    </main>
+    <footer>
+        <span>Rio City Guide © 2026</span>
+        <span>Explore thoughtfully · <a href="about.html">About this guide</a>
+        </span>
+    </footer>
+    <script src="../js/script.js">
+
+    </script>
+    </body>
+    </html>

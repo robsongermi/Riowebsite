@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Discover Rio de Janeiro attractions, beaches, culture and favourite places.">
+        <title>Attractions | Rio City Guide</title>
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+    <body class="rio">
+        <header class="site-header">
+            <a class="brand" href="index.html">RIO<span> / CITY GUIDE</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="attractions.html">Attractions</a>
+                <a href="favourites.html">My Places <span class="fav-count">0</span>
+                </a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        </header>
+        <main class="section listing-page">
+            <p class="eyebrow">THE RIO CITY GUIDE</p>
+            <h1>Places to discover</h1>
+            <p class="lead">Find your next adventure. Search by name or keyword, filter by category, and save places you love.</p>
+            <div class="filters">
+                <input id="searchInput" type="search" placeholder="Search beaches, landmarks, neighbourhoods…" aria-label="Search attractions"><select id="categoryFilter" aria-label="Filter by category">
+                    <option value="all">All categories</option>
+                    <option value="landmark">Landmark</option>
+                    <option value="nature">Nature</option>
+                    <option value="beach">Beach</option>
+                    <option value="culture">Culture</option>
+                    <option value="museum">Museum</option>
+                </select>
+            </div>
+            <p id="resultCount" class="result-count" role="status"></p>
+            <div class="place-grid" id="placeGrid">
+                
+                
+                
+                
+                <article class="place-card" data-category="landmark" data-name="christ the redeemer" data-keywords="the iconic mountaintop statue with sweeping views over rio. corcovado mountain">
+                    <img src="../images/cristo.jpeg" alt="Illustrated scenery for Christ the Redeemer" loading="lazy">
+                    <div class="card-copy">
+                        <div class="eyebrow">Landmark · Corcovado Mountain</div>
+                        <h3>Christ the Redeemer</h3>
+                        <p>The iconic mountaintop statue with sweeping views over Rio.</p>
+                        <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                        <div class="visitor-details" hidden>
+                            <strong>Good to know:</strong> Go early for clearer views or evining for iluminated city view; check train or van tickets.</div>
+                            <button type="button" class="save-btn" data-fav="Christ the Redeemer" aria-pressed="false">♡ Save to My Places</button>
+                        </div>
+                    </article>
+
+                    <article class="place-card" data-category="landmark" data-name="jardin botanico" data-keywords="The Botanical Garden of Rio de Janeiro is a historic and scientific institution that preserves a diverse collection of plant species.">
+                    <img src="../images/Jardin-botanico.jpeg" alt="Illustrated scenery for Jardin Botanico" loading="lazy">
+                    <div class="card-copy">
+                        <div class="eyebrow">Landmark · Botanical Garden (Jardim Botânico)</div>
+                        <h3>Botanical Garden</h3>
+                        <p>The garden protects rare plant species and plays a quiet role in environmental research.</p>
+                        <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                        <div class="visitor-details" hidden>
+                            <strong>Good to know:</strong> Tickets cost around BRL 67 for adults. Seniors and students pay less. Arrive early to avoid heat and school groups.</div>
+                            <button type="button" class="save-btn" data-fav="Botanical Garden" aria-pressed="false">♡ Save to My Places</button>
+                        </div>
+                    </article>
+                    
+                    <article class="place-card" data-category="landmark" data-name="Arcos da Lapa" data-keywords="Also called the Aqueduto da Carioca — is an 18th‑century colonial aqueduct located in the Lapa neighborhood">
+                        <img src="../images/arcos-lapa.webp" alt="Illustrated scenery for Arcos da Lapa" loading="lazy">
+                        <div class="card-copy">
+                            <div class="eyebrow">Landmark · Lapa</div>
+                            <h3>Arcos da Lapa</h3>
+                            <p>Also called the Aqueduto da Carioca — is an 18th‑century colonial aqueduct located in the Lapa neighborhood.</p>
+                            <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                            <div class="visitor-details" hidden>
+                                <strong>Good to know:</strong>  Best light for photography in early morning or late afternoon; at night, the arches are illuminated and surrounded by samba circles.</div>
+                                <button type="button" class="save-btn" data-fav="Arcos da Lapa" aria-pressed="false">♡ Save to My Places</button>
+                            </div>
+                        </article>
+                    
+                    
+                    <article class="place-card" data-category="landmark" data-name="municipal theatre" data-keywords="The Municipal Theater of Rio de Janeiro is a stage where history and art meet">
+                        <img src="../images/minicipal-theatre.jpg" alt="Illustrated scenery for municipal theatre" loading="lazy">
+                        <div class="card-copy">
+                            <div class="eyebrow">Landmark ·Cinelandia, Downtown </div>
+                            <h3>Municipal Theater</h3>
+                            <p>The Municipal Theater of Rio de Janeiro is a stage where history and art meet.</p>
+                            <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                            <div class="visitor-details" hidden>
+                                <strong>Good to know:</strong> To plan your visit to the Municipal Theater, check the repertoire, or purchase tickets, it is recommended to use official sources. </div>
+                                <button type="button" class="save-btn" data-fav="municipal theatre" aria-pressed="false">♡ Save to My Places</button>
+                            </div>
+                        </article>
+
+                        <article class="place-card" data-category="nature" data-name="catacumba" data-keywords="ride the cable car above guanabara bay for unforgettable panoramas. urca">
+                            <img src="../images/Catacumba.jpg" alt="Illustrated scenery for Catacumba" loading="lazy">
+                            <div class="card-copy">
+                                <div class="eyebrow">Nature · Municipal Natural Park</div>
+                                <h3>Catacumba</h3>
+                                <p>A forested hillside park on the shore of Lagoa Rodrigo de Freitas.</p>
+                                <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                <div class="visitor-details" hidden>
+                                    <strong>Good to know:</strong> Catacumba combines short hiking trails with an outdoor sculpture garden and a viewpoint called Mirante do Sacopã.</div>
+                                    <button type="button" class="save-btn" data-fav="Catacumba" aria-pressed="false">♡ Save to My Places</button>
+                                </div>
+                            </article>
+                    
+                    
+                    
+                        <article class="place-card" data-category="nature" data-name="sugarloaf mountain" data-keywords="ride the cable car above guanabara bay for unforgettable panoramas. urca">
+                            <img src="../images/sugarloaf.jpg" alt="Illustrated scenery for Sugarloaf Mountain" loading="lazy">
+                            <div class="card-copy">
+                                <div class="eyebrow">Nature · Urca</div>
+                                <h3>Sugarloaf Mountain</h3>
+                                <p>Ride the cable car above Guanabara Bay for unforgettable panoramas.</p>
+                                <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                <div class="visitor-details" hidden>
+                                    <strong>Good to know:</strong> Sunset is popular; book tickets ahead.</div>
+                                    <button type="button" class="save-btn" data-fav="Sugarloaf Mountain" aria-pressed="false">♡ Save to My Places</button>
+                                </div>
+                            </article>
+
+                            <article class="place-card" data-category="nature" data-name="pedra " data-keywords=" Visitors love the breathtaking panoramic views of Rio de Janeiro, including the cityscape">
+                            <img src="../images/pedra-da-gavea.jpg" alt="Illustrated scenery for Pedra da Gavea" loading="lazy">
+                            <div class="card-copy">
+                                <div class="eyebrow">Nature · Floresta da Tijuca</div>
+                                <h3>Gavea Rock</h3>
+                                <p> Visitors love the breathtaking panoramic views of Rio de Janeiro, including the cityscape.</p>
+                                <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                <div class="visitor-details" hidden>
+                                    <strong>Good to know:</strong> Sunset is popular; book tickets ahead.</div>
+                                    <button type="button" class="save-btn" data-fav="Pedra da Gavea" aria-pressed="false">♡ Save to My Places</button>
+                                </div>
+                            </article>
+
+
+
+
+
+
+
+                            <article class="place-card" data-category="beach" data-name="copacabana beach" data-keywords="a legendary stretch of sand, beach kiosks and oceanfront promenade. copacabana">
+                                <img src="../images/Copacabana.jpg" alt="Illustrated scenery for Copacabana Beach" loading="lazy">
+                                <div class="card-copy">
+                                    <div class="eyebrow">Beach · Copacabana</div>
+                                    <h3>Copacabana Beach</h3>
+                                    <p>A legendary stretch of sand, beach kiosks and oceanfront promenade.</p>
+                                    <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                    <div class="visitor-details" hidden>
+                                        <strong>Good to know:</strong> Bring sun protection and watch your belongings.</div>
+                                        <button type="button" class="save-btn" data-fav="Copacabana Beach" aria-pressed="false">♡ Save to My Places</button>
+                                    </div>
+                                
+                                
+                                </article>
+                                <article class="place-card" data-category="beach" data-name="arraial do cabo" data-keywords="a must-visit destination for beach and nature lovers. arraial do cabo">
+                                <img src="../images/arraial-cabo.jpg" alt="Illustrated scenery for Arraial do Cabo" loading="lazy">
+                                <div class="card-copy">
+                                    <div class="eyebrow">Beach · Arraial do Cabo</div>
+                                    <h3>Arraial do Cabo</h3>
+                                    <p>A beautiful coastal town known for its stunning beaches and vibrant atmosphere.</p>
+                                    <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                    <div class="visitor-details" hidden>
+                                        <strong>Good to know:</strong> Swim in crystal-clear waters, relax on soft golden sand, and admire stunning scenery.</div>
+                                        <button type="button" class="save-btn" data-fav="Arraial do Cabo" aria-pressed="false">♡ Save to My Places</button>
+                                    </div>
+                                </article>
+
+
+
+
+
+
+                                <article class="place-card" data-category="beach" data-name="ipanema beach" data-keywords="golden sands, lively beach culture and spectacular sunset views. ipanema">
+                                    <img src="../images/Ipanema-Beach.jpg" alt="Illustrated scenery for Ipanema Beach" loading="lazy">
+                                    <div class="card-copy">
+                                        <div class="eyebrow">Beach · Ipanema</div>
+                                        <h3>Ipanema Beach</h3>
+                                        <p>Golden sands, lively beach culture and spectacular sunset views.</p>
+                                        <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                        <div class="visitor-details" hidden>
+                                            <strong>Good to know:</strong> Arpoador rocks are a popular sunset viewpoint.</div>
+                                            <button type="button" class="save-btn" data-fav="Ipanema Beach" aria-pressed="false">♡ Save to My Places</button>
+                                        </div>
+                                    </article>
+                                
+                                    <article class="place-card" data-category="beach" data-name="Leblon Beach" data-keywords="Popular with families and those seeking a calmer environment. Leblon">
+                                        <img src="../images/praia-do-leblon.jpg" alt="Illustrated scenery for Leblon Beach" loading="lazy">
+                                        <div class="card-copy">
+                                            <div class="eyebrow">Beach · Leblon</div>
+                                            <h3>Leblon Beach</h3>
+                                            <p>Popular with families and those seeking a calmer environment.</p>
+                                            <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                            <div class="visitor-details" hidden>
+                                                <strong>Good to know:</strong> A quieter, more residential extension of Ipanema.</div>
+                                                <button type="button" class="save-btn" data-fav="Leblon Beach" aria-pressed="false">♡ Save to My Places</button>
+                                            </div>
+                                        </article>
+
+
+
+
+
+
+
+                                    <article class="place-card" data-category="culture" data-name="selarón steps" data-keywords="a colourful mosaic staircase created by artist jorge selarón. lapa / santa teresa">
+                                        <img src="../images/selaron.webp" alt="Illustrated scenery for Selarón Steps" loading="lazy">
+                                        <div class="card-copy">
+                                            <div class="eyebrow">Culture · Lapa / Santa Teresa</div>
+                                            <h3>Selarón Steps</h3>
+                                            <p>A colourful mosaic staircase created by artist Jorge Selarón.</p>
+                                            <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                            <div class="visitor-details" hidden>
+                                                <strong>Good to know:</strong> Visit in daylight and be respectful of residents.</div>
+                                                <button type="button" class="save-btn" data-fav="Selarón Steps" aria-pressed="false">♡ Save to My Places</button>
+                                            </div>
+                                        </article>
+
+
+                                    <article class="place-card" data-category="culture" data-name="Marques de Sapucai" data-keywords="Top samba tourist spot in Rio de Janeiro (and Carnaval Experience), Sambódromo da Marquês de Sapucaí">
+                                        <img src="../images/samba.jpg" alt="Illustrated scenery for Marques de Sapucai" loading="lazy">
+                                        <div class="card-copy">
+                                            <div class="eyebrow">Culture · Marques de Sapucai/ Santo Cristo</div>
+                                            <h3>Marques de Sapucai</h3>
+                                            <p>Top samba tourist spot in Rio de Janeiro (and Carnaval Experience), Sambódromo da Marquês de Sapucaí.</p>
+                                            <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                            <div class="visitor-details" hidden>
+                                                <strong>Good to know:</strong> The VIP camarote seating is visible across the way.</div>
+                                                <button type="button" class="save-btn" data-fav="Marques de Sapucai" aria-pressed="false">♡ Save to My Places</button>
+                                            </div>
+                                        </article>
+
+
+
+
+                                    <article class="place-card" data-category="culture" data-name="Favela da Rocinha" data-keywords=" Rocinha is the largest favela in Brazil and impresses with its grandeur, vibrant culture, autonomous commerce, and unique geography.">
+                                        <img src="../images/rocinha.jpg" alt="Illustrated scenery for Rocinha" loading="lazy">
+                                        <div class="card-copy">
+                                            <div class="eyebrow">Culture · Rocinha/ South Zone</div>
+                                            <h3>Favela da Rocinha</h3>
+                                            <p>Rocinha is the largest favela in Brazil and impresses with its grandeur, vibrant culture, autonomous commerce, and unique geography.</p>
+                                            <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                            <div class="visitor-details" hidden>
+                                                <strong>Good to know:</strong> Take an in-depth look at Rio's Rochina Favela with a local guide.</div>
+                                                <button type="button" class="save-btn" data-fav="Favela da Rocinha" aria-pressed="false">♡ Save to My Places</button>
+                                            </div>
+                                        </article>
+
+
+
+                                        <article class="place-card" data-category="nature" data-name="tijuca national park" data-keywords="explore lush atlantic rainforest, trails and scenic waterfalls. tijuca">
+                                            <img src="../images/Tijuca-Park.jpg" alt="Illustrated scenery for Tijuca National Park" loading="lazy">
+                                            <div class="card-copy">
+                                                <div class="eyebrow">Nature · Tijuca</div>
+                                                <h3>Tijuca National Park</h3>
+                                                <p>Explore lush Atlantic rainforest, trails and scenic waterfalls.</p>
+                                                <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                                <div class="visitor-details" hidden>
+                                                    <strong>Good to know:</strong> Choose trails suitable for your fitness and the weather.</div>
+                                                    <button type="button" class="save-btn" data-fav="Tijuca National Park" aria-pressed="false">♡ Save to My Places</button>
+                                                </div>
+                                            </article>
+
+
+
+
+
+
+                                            <article class="place-card" data-category="museum" data-name="museum of tomorrow" data-keywords="a striking science museum exploring the planet and our future. praça mauá">
+                                                <img src="../images/museo-do-amanha-building.jpg" alt="Illustrated scenery for Museum of Tomorrow" loading="lazy">
+                                                <div class="card-copy">
+                                                    <div class="eyebrow">Museum · Praça Mauá</div>
+                                                    <h3>Museum of Tomorrow</h3>
+                                                    <p>A striking science museum exploring the planet and our future.</p>
+                                                    <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                                    <div class="visitor-details" hidden>
+                                                        <strong>Good to know:</strong> Check current exhibitions and opening times.</div>
+                                                        <button type="button" class="save-btn" data-fav="Museum of Tomorrow" aria-pressed="false">♡ Save to My Places</button>
+                                                    </div>
+                                                </article>
+
+                                            
+                                            
+                                            <article class="place-card" data-category="museum" data-name="museum of republic" data-keywords="Transformed from palace to presidential residence in 1889 with the overthrow of the monarchy">
+                                                <img src="../images/museu-repuplica.jpg" alt="Illustrated scenery for Museum of Republic" loading="lazy">
+                                                <div class="card-copy">
+                                                    <div class="eyebrow">Museum · Palacio do Catete</div>
+                                                    <h3>Museum of Republic</h3>
+                                                    <p>Transformed from palace to presidential residence in 1889 with the overthrow of the monarchy.</p>
+                                                    <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                                    <div class="visitor-details" hidden>
+                                                        <strong>Good to know:</strong> Check current exhibitions, opening times and admission is free.</div>
+                                                        <button type="button" class="save-btn" data-fav="Museum of Republic" aria-pressed="false">♡ Save to My Places</button>
+                                                    </div>
+                                                </article>
+
+
+                                                
+
+                                            <article class="place-card" data-category="museum" data-name="museum of contemporary art" data-keywords="MAC’s shape resembles a flower, or a spaceship, floating on a rock toward the sea">
+                                                <img src="../images/Niteroi-museum.webp" alt="Illustrated scenery for Museum of Contemporary Art" loading="lazy">
+                                                <div class="card-copy">
+                                                    <div class="eyebrow">Museum · Niterói</div>
+                                                    <h3>Museum of Contemporary Art</h3>
+                                                    <p>MAC’s shape resembles a flower, or a spaceship, floating on a rock toward the sea.</p>
+                                                    <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                                    <div class="visitor-details" hidden>
+                                                        <strong>Good to know:</strong> All visitors arriving at the Museum by bicycles will have free entrance.</div>
+                                                        <button type="button" class="save-btn" data-fav="Museum of Contemporary Art" aria-pressed="false">♡ Save to My Places</button>
+                                                    </div>
+                                                </article>
+
+
+
+
+
+
+                                            
+                                            
+                                                <article class="place-card" data-category="museum" data-name="museum of modern art" data-keywords="a renowned art museum featuring works by Brazilian and international artists.">
+                                                <img src="../images/Museu_de_Arte_Moderna.jpg" alt="Illustrated scenery for Museum of Modern Art" loading="lazy">
+                                                <div class="card-copy">
+                                                    <div class="eyebrow">Museum · Flamengo Park</div>
+                                                    <h3>Museum of Modern Art</h3>
+                                                    <p>A renowned art museum featuring works by Brazilian and international artists.</p>
+                                                    <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                                    <div class="visitor-details" hidden>
+                                                        <strong>Good to know:</strong> Visit on a Wednesday afternoon for a free guided tour.</div>
+                                                        <button type="button" class="save-btn" data-fav="Museum of Modern Art" aria-pressed="false">♡ Save to My Places</button>
+                                                    </div>
+                                                </article>
+
+
+
+
+
+
+
+                                                <article class="place-card" data-category="culture" data-name="maracanã stadium" data-keywords="discover one of football’s most famous stadiums. maracanã">
+                                                    <img src="../images/maracana.jpg" alt="Illustrated scenery for Maracanã Stadium" loading="lazy">
+                                                    <div class="card-copy">
+                                                        <div class="eyebrow">Culture · Maracanã</div>
+                                                        <h3>Maracanã Stadium</h3>
+                                                        <p>Discover one of football’s most famous stadiums.</p>
+                                                        <button type="button" class="details-btn" aria-expanded="false">+ Visitor tips</button>
+                                                        <div class="visitor-details" hidden>
+                                                            <strong>Good to know:</strong> Tours and match access depend on the event calendar.</div>
+                                                            <button type="button" class="save-btn" data-fav="Maracanã Stadium" aria-pressed="false">♡ Save to My Places</button>
+                                                        </div>
+                                                    </article>
+
+
+
+
+
+
+                                            </div>
+                                            <p id="emptyState" class="empty-state" hidden>No places match your search. Try a different keyword or category.</p>
+                                        </main>
+                                        <footer>
+                                            <span>Rio City Guide © 2026</span>
+                                            <span>Explore thoughtfully · <a href="about.html">About this guide</a>
+                                            </span>
+                                        </footer>
+                                        <script src="../js/script.js">
+
+                                        </script>
+                                        </body>
+                                        </html>
